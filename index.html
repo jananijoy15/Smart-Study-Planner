@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">📚 Smart Study Planner</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#planner">Planner</a>
+        <a href="#tasks">Tasks</a>
+    </nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-icon">📖</div>
+
+        <h1>Plan Your Study. Achieve Your Goals.</h1>
+
+        <p>
+            Organize your subjects, set priorities,
+            track your progress, and study smarter.
+        </p>
+
+        <a href="#planner" class="btn">
+            Create Study Plan
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="planner-section" id="planner">
+
+    <h2>📝 Create Your Study Plan</h2>
+
+    <p>Add your subject and decide how you want to study it.</p>
+
+    <div class="form-box">
+
+        <label for="subject">
+            📚 Subject Name
+        </label>
+
+        <input
+            type="text"
+            id="subject"
+            placeholder="Example: Data Structures"
+        >
+
+
+        <label for="topic">
+            📖 Topic
+        </label>
+
+        <input
+            type="text"
+            id="topic"
+            placeholder="Example: Trees and Graphs"
+        >
+
+
+        <label for="examDate">
+            📅 Exam Date
+        </label>
+
+        <input
+            type="date"
+            id="examDate"
+        >
+
+
+        <label for="hours">
+            ⏰ Study Hours
+        </label>
+
+        <input
+            type="number"
+            id="hours"
+            min="1"
+            max="12"
+            placeholder="Hours per day"
+        >
+
+
+        <label for="priority">
+            🎯 Priority
+        </label>
+
+        <select id="priority">
+
+            <option value="">
+                Select Priority
+            </option>
+
+            <option value="High">
+                🔴 High
+            </option>
+
+            <option value="Medium">
+                🟡 Medium
+            </option>
+
+            <option value="Low">
+                🟢 Low
+            </option>
+
+        </select>
+
+
+        <button
+            type="button"
+            onclick="addStudyTask()"
+            class="add-btn">
+
+            ➕ Add Study Task
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<section class="tasks-section" id="tasks">
+
+    <h2>📋 My Study Plan</h2>
+
+    <p>Your planned study tasks will appear here.</p>
+
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+
+            <span id="totalTasks">0</span>
+
+            <p>Total Tasks</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span id="completedTasks">0</span>
+
+            <p>Completed</p>
+
+        </div>
+
+
+        <div class="stat-card">
+
+            <span id="pendingTasks">0</span>
+
+            <p>Pending</p>
+
+        </div>
+
+    </div>
+
+
+    <div id="taskContainer">
+
+        <div class="empty-task">
+
+            <span>📚</span>
+
+            <p>
+                No study tasks added yet.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 Smart Study Planner</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
